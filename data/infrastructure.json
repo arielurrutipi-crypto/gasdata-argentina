@@ -2,16 +2,16 @@
   "meta": {
     "schemaVersion": 1,
     "strategy": "hybrid",
-    "generatedAt": "2027-01-02T03:32-03:00",
+    "generatedAt": "2027-01-02T11:36-03:00",
     "inventoryVerifiedAt": "2026-10-13",
     "excludedProjectIds": [
       "G07"
     ],
     "officialStatus": "partial",
-    "newsLinkedAt": "2027-01-02T03:32-03:00",
-    "pendingCount": 76,
-    "officialLastSuccessAt": "2027-01-02T03:32-03:00",
-    "officialErrors": 15,
+    "newsLinkedAt": "2027-01-02T11:36-03:00",
+    "pendingCount": 78,
+    "officialLastSuccessAt": "2027-01-02T11:36-03:00",
+    "officialErrors": 17,
     "newsFrequency": "Cada hora, colector existente",
     "officialFrequency": "Descubrimiento diario; documentos en rotación semanal",
     "newsCursor": "2027-01-01T23:55:00-03:00"
@@ -9150,7 +9150,7 @@
       "publishedAt": "2026-03-12",
       "datePrecision": "day",
       "firstDetectedAt": "2026-10-13T10:23-03:00",
-      "lastDetectedAt": "2027-01-02T03:32-03:00",
+      "lastDetectedAt": "2027-01-02T11:36-03:00",
       "matchedAliases": [
         "tgs + ngl"
       ]
@@ -9166,7 +9166,7 @@
       "publishedAt": "2026-02-09",
       "datePrecision": "day",
       "firstDetectedAt": "2026-10-13T10:23-03:00",
-      "lastDetectedAt": "2027-01-02T03:32-03:00",
+      "lastDetectedAt": "2027-01-02T11:36-03:00",
       "matchedAliases": [
         "gasoducto perito moreno"
       ]
@@ -9182,7 +9182,7 @@
       "publishedAt": "2026-02-09",
       "datePrecision": "day",
       "firstDetectedAt": "2026-10-13T10:23-03:00",
-      "lastDetectedAt": "2027-01-02T03:32-03:00",
+      "lastDetectedAt": "2027-01-02T11:36-03:00",
       "matchedAliases": [
         "ampliacion + perito moreno"
       ]
@@ -9198,7 +9198,7 @@
       "publishedAt": "2025-10-20",
       "datePrecision": "day",
       "firstDetectedAt": "2026-10-13T10:23-03:00",
-      "lastDetectedAt": "2027-01-02T03:32-03:00",
+      "lastDetectedAt": "2027-01-02T11:36-03:00",
       "matchedAliases": [
         "gasoducto perito moreno"
       ]
@@ -9214,7 +9214,7 @@
       "publishedAt": "2025-10-20",
       "datePrecision": "day",
       "firstDetectedAt": "2026-10-13T10:23-03:00",
-      "lastDetectedAt": "2027-01-02T03:32-03:00",
+      "lastDetectedAt": "2027-01-02T11:36-03:00",
       "matchedAliases": [
         "ampliacion + perito moreno"
       ]
@@ -9223,14 +9223,14 @@
       "id": "03950acdbf662d7798ff2308",
       "projectId": "G08",
       "url": "https://www.tgn.com.ar/assets/media/2026/09/2026-09-17_Comunicado_de_Prensa_TGN-Gasoducto_Manuel_Belgrano.pdf",
-      "title": "17/09/2026. TGN impulsa la construcción del Gasoducto Manuel Belgrano",
+      "title": "2026-09-17_Comunicado_de_Prensa_TGN-Gasoducto_Manuel_Belgrano.pdf",
       "source": "TGN",
       "sourceType": "official",
-      "summary": "TGN aborda trabajos de obra vinculados a Gasoducto Manuel Belgrano y obras complementarias TGN. La referencia se conserva para seguir los hitos de esta obra.",
+      "summary": "TGN aborda novedades del proyecto vinculados a Gasoducto Manuel Belgrano y obras complementarias TGN. La referencia se conserva para seguir los hitos de esta obra.",
       "publishedAt": "2026-09-17",
       "datePrecision": "day",
       "firstDetectedAt": "2026-10-13T10:23-03:00",
-      "lastDetectedAt": "2027-01-02T03:32-03:00",
+      "lastDetectedAt": "2027-01-02T11:36-03:00",
       "matchedAliases": [
         "gasoducto manuel belgrano",
         "tgn + manuel belgrano"
@@ -9247,7 +9247,7 @@
       "publishedAt": null,
       "datePrecision": "unknown",
       "firstDetectedAt": "2026-10-13T10:23-03:00",
-      "lastDetectedAt": "2027-01-02T03:32-03:00",
+      "lastDetectedAt": "2027-01-02T11:36-03:00",
       "matchedAliases": [
         "gasoducto manuel belgrano"
       ]
@@ -9833,7 +9833,7 @@
       "publishedAt": "2024-09-20T03:58:35+00:00",
       "datePrecision": "instant",
       "firstDetectedAt": "2026-10-14T20:44-03:00",
-      "lastDetectedAt": "2026-12-26T10:15-03:00",
+      "lastDetectedAt": "2027-01-02T11:36-03:00",
       "matchedAliases": [
         "fenix + gas",
         "fenix + totalenergies"
@@ -9866,7 +9866,7 @@
       "publishedAt": null,
       "datePrecision": "unknown",
       "firstDetectedAt": "2026-10-14T20:44-03:00",
-      "lastDetectedAt": "2026-12-26T10:15-03:00",
+      "lastDetectedAt": "2027-01-02T11:36-03:00",
       "matchedAliases": [
         "la calera + pluspetrol"
       ]
@@ -9915,7 +9915,7 @@
       "publishedAt": "2026-08-14",
       "datePrecision": "day",
       "firstDetectedAt": "2026-10-14T20:44-03:00",
-      "lastDetectedAt": "2026-12-26T10:15-03:00",
+      "lastDetectedAt": "2027-01-02T11:36-03:00",
       "matchedAliases": [
         "argentina lng"
       ]
@@ -9947,7 +9947,7 @@
       "publishedAt": null,
       "datePrecision": "unknown",
       "firstDetectedAt": "2026-10-14T20:44-03:00",
-      "lastDetectedAt": "2026-12-26T10:15-03:00",
+      "lastDetectedAt": "2027-01-02T11:36-03:00",
       "matchedAliases": [
         "argentina lng"
       ]
@@ -9963,7 +9963,7 @@
       "publishedAt": "2026-04-01",
       "datePrecision": "day",
       "firstDetectedAt": "2026-10-14T21:10-03:00",
-      "lastDetectedAt": "2026-12-26T10:15-03:00",
+      "lastDetectedAt": "2027-01-02T11:36-03:00",
       "matchedAliases": [
         "gasoducto regional centro ii"
       ]
@@ -12950,7 +12950,7 @@
       "publishedAt": "2026-12-03T16:09:36+00:00",
       "datePrecision": "instant",
       "firstDetectedAt": "2026-12-03T15:51-03:00",
-      "lastDetectedAt": "2027-01-02T03:32-03:00",
+      "lastDetectedAt": "2027-01-02T11:36-03:00",
       "matchedAliases": [
         "vaca muerta oil sur"
       ]
@@ -12966,7 +12966,7 @@
       "publishedAt": "2026-12-03T16:09:36+00:00",
       "datePrecision": "instant",
       "firstDetectedAt": "2026-12-03T15:51-03:00",
-      "lastDetectedAt": "2027-01-02T03:32-03:00",
+      "lastDetectedAt": "2027-01-02T11:36-03:00",
       "matchedAliases": [
         "puerto rosales + otamerica"
       ]
@@ -12982,7 +12982,7 @@
       "publishedAt": "2026-12-03T11:45:00+00:00",
       "datePrecision": "instant",
       "firstDetectedAt": "2026-12-03T15:51-03:00",
-      "lastDetectedAt": "2027-01-02T03:32-03:00",
+      "lastDetectedAt": "2027-01-02T11:36-03:00",
       "matchedAliases": [
         "oleoducto trasandino"
       ]
@@ -13062,7 +13062,7 @@
       "publishedAt": "2026-12-03T21:41:09+00:00",
       "datePrecision": "instant",
       "firstDetectedAt": "2026-12-04T06:57-03:00",
-      "lastDetectedAt": "2027-01-02T03:32-03:00",
+      "lastDetectedAt": "2027-01-02T11:36-03:00",
       "matchedAliases": [
         "argentina lng"
       ]
@@ -13078,7 +13078,7 @@
       "publishedAt": "2026-12-04T17:17:00-03:00",
       "datePrecision": "instant",
       "firstDetectedAt": "2026-12-04T22:52-03:00",
-      "lastDetectedAt": "2027-01-02T03:32-03:00",
+      "lastDetectedAt": "2027-01-02T11:36-03:00",
       "matchedAliases": [
         "san matias pipeline"
       ]
@@ -13094,7 +13094,7 @@
       "publishedAt": "2026-12-04T12:15:00+00:00",
       "datePrecision": "instant",
       "firstDetectedAt": "2026-12-04T22:52-03:00",
-      "lastDetectedAt": "2027-01-02T03:32-03:00",
+      "lastDetectedAt": "2027-01-02T11:36-03:00",
       "matchedAliases": [
         "argentina lng"
       ]
@@ -13110,7 +13110,7 @@
       "publishedAt": "2026-12-04T10:30:00+00:00",
       "datePrecision": "instant",
       "firstDetectedAt": "2026-12-04T22:52-03:00",
-      "lastDetectedAt": "2027-01-02T03:32-03:00",
+      "lastDetectedAt": "2027-01-02T11:36-03:00",
       "matchedAliases": [
         "argentina lng"
       ]
@@ -13126,7 +13126,7 @@
       "publishedAt": "2026-12-04T23:55:00-03:00",
       "datePrecision": "instant",
       "firstDetectedAt": "2026-12-05T07:48-03:00",
-      "lastDetectedAt": "2027-01-02T03:32-03:00",
+      "lastDetectedAt": "2027-01-02T11:36-03:00",
       "matchedAliases": [
         "argentina lng"
       ]
@@ -13142,7 +13142,7 @@
       "publishedAt": "2026-12-04T23:55:00-03:00",
       "datePrecision": "instant",
       "firstDetectedAt": "2026-12-05T07:48-03:00",
-      "lastDetectedAt": "2027-01-02T03:32-03:00",
+      "lastDetectedAt": "2027-01-02T11:36-03:00",
       "matchedAliases": [
         "argentina lng"
       ]
@@ -13158,7 +13158,7 @@
       "publishedAt": "2026-12-05T18:45:16+00:00",
       "datePrecision": "instant",
       "firstDetectedAt": "2026-12-05T16:19-03:00",
-      "lastDetectedAt": "2027-01-02T03:32-03:00",
+      "lastDetectedAt": "2027-01-02T11:36-03:00",
       "matchedAliases": [
         "argentina lng"
       ]
@@ -13174,7 +13174,7 @@
       "publishedAt": "2026-12-07T21:47:56+00:00",
       "datePrecision": "instant",
       "firstDetectedAt": "2026-12-07T23:09-03:00",
-      "lastDetectedAt": "2027-01-02T03:32-03:00",
+      "lastDetectedAt": "2027-01-02T11:36-03:00",
       "matchedAliases": [
         "san matias pipeline",
         "smp + gasoducto"
@@ -13191,7 +13191,7 @@
       "publishedAt": "2026-12-07T14:38:45+00:00",
       "datePrecision": "instant",
       "firstDetectedAt": "2026-12-07T23:09-03:00",
-      "lastDetectedAt": "2027-01-02T03:32-03:00",
+      "lastDetectedAt": "2027-01-02T11:36-03:00",
       "matchedAliases": [
         "san matias pipeline"
       ]
@@ -13207,7 +13207,7 @@
       "publishedAt": "2026-12-07T09:26:00+00:00",
       "datePrecision": "instant",
       "firstDetectedAt": "2026-12-07T23:09-03:00",
-      "lastDetectedAt": "2027-01-02T03:32-03:00",
+      "lastDetectedAt": "2027-01-02T11:36-03:00",
       "matchedAliases": [
         "argentina lng"
       ]
@@ -13223,7 +13223,7 @@
       "publishedAt": "2026-12-08T18:59:34+00:00",
       "datePrecision": "instant",
       "firstDetectedAt": "2026-12-08T21:47-03:00",
-      "lastDetectedAt": "2027-01-02T03:32-03:00",
+      "lastDetectedAt": "2027-01-02T11:36-03:00",
       "matchedAliases": [
         "southern energy",
         "hilli episeyo"
@@ -13240,7 +13240,7 @@
       "publishedAt": "2026-12-08T18:59:34+00:00",
       "datePrecision": "instant",
       "firstDetectedAt": "2026-12-08T21:47-03:00",
-      "lastDetectedAt": "2027-01-02T03:32-03:00",
+      "lastDetectedAt": "2027-01-02T11:36-03:00",
       "matchedAliases": [
         "gasoducto + southern energy"
       ]
@@ -13256,7 +13256,7 @@
       "publishedAt": "2026-12-08T18:00:00+00:00",
       "datePrecision": "instant",
       "firstDetectedAt": "2026-12-08T21:47-03:00",
-      "lastDetectedAt": "2027-01-02T03:32-03:00",
+      "lastDetectedAt": "2027-01-02T11:36-03:00",
       "matchedAliases": [
         "southern energy",
         "hilli episeyo"
@@ -13273,7 +13273,7 @@
       "publishedAt": "2026-12-08T18:00:00+00:00",
       "datePrecision": "instant",
       "firstDetectedAt": "2026-12-08T21:47-03:00",
-      "lastDetectedAt": "2027-01-02T03:32-03:00",
+      "lastDetectedAt": "2027-01-02T11:36-03:00",
       "matchedAliases": [
         "gasoducto + southern energy"
       ]
@@ -13289,7 +13289,7 @@
       "publishedAt": "2026-12-09T12:15:00+00:00",
       "datePrecision": "instant",
       "firstDetectedAt": "2026-12-09T09:51-03:00",
-      "lastDetectedAt": "2027-01-02T03:32-03:00",
+      "lastDetectedAt": "2027-01-02T11:36-03:00",
       "matchedAliases": [
         "vmos",
         "vaca muerta oil sur"
@@ -13306,7 +13306,7 @@
       "publishedAt": "2026-12-09T08:22:00-03:00",
       "datePrecision": "instant",
       "firstDetectedAt": "2026-12-09T09:51-03:00",
-      "lastDetectedAt": "2027-01-02T03:32-03:00",
+      "lastDetectedAt": "2027-01-02T11:36-03:00",
       "matchedAliases": [
         "southern energy"
       ]
@@ -13322,7 +13322,7 @@
       "publishedAt": "2026-12-09T08:22:00-03:00",
       "datePrecision": "instant",
       "firstDetectedAt": "2026-12-09T09:51-03:00",
-      "lastDetectedAt": "2027-01-02T03:32-03:00",
+      "lastDetectedAt": "2027-01-02T11:36-03:00",
       "matchedAliases": [
         "gasoducto + southern energy"
       ]
@@ -13338,7 +13338,7 @@
       "publishedAt": "2026-12-09T15:24:27-03:00",
       "datePrecision": "instant",
       "firstDetectedAt": "2026-12-10T01:14-03:00",
-      "lastDetectedAt": "2027-01-02T03:32-03:00",
+      "lastDetectedAt": "2027-01-02T11:36-03:00",
       "matchedAliases": [
         "argentina lng"
       ]
@@ -13354,7 +13354,7 @@
       "publishedAt": "2026-12-09T11:00:00+00:00",
       "datePrecision": "instant",
       "firstDetectedAt": "2026-12-10T01:14-03:00",
-      "lastDetectedAt": "2027-01-02T03:32-03:00",
+      "lastDetectedAt": "2027-01-02T11:36-03:00",
       "matchedAliases": [
         "argentina lng"
       ]
@@ -13370,7 +13370,7 @@
       "publishedAt": "2026-12-10T11:23:00+00:00",
       "datePrecision": "instant",
       "firstDetectedAt": "2026-12-10T16:50-03:00",
-      "lastDetectedAt": "2027-01-02T03:32-03:00",
+      "lastDetectedAt": "2027-01-02T11:36-03:00",
       "matchedAliases": [
         "gasoducto perito moreno"
       ]
@@ -13386,7 +13386,7 @@
       "publishedAt": "2026-12-10T11:15:00+00:00",
       "datePrecision": "instant",
       "firstDetectedAt": "2026-12-10T16:50-03:00",
-      "lastDetectedAt": "2027-01-02T03:32-03:00",
+      "lastDetectedAt": "2027-01-02T11:36-03:00",
       "matchedAliases": [
         "argentina lng"
       ]
@@ -13451,7 +13451,7 @@
       "publishedAt": "2026-12-11T09:42:00+00:00",
       "datePrecision": "instant",
       "firstDetectedAt": "2026-12-11T07:19-03:00",
-      "lastDetectedAt": "2027-01-02T03:32-03:00",
+      "lastDetectedAt": "2027-01-02T11:36-03:00",
       "matchedAliases": [
         "vaca muerta oil sur"
       ]
@@ -13467,7 +13467,7 @@
       "publishedAt": "2026-12-10T22:04:37+00:00",
       "datePrecision": "instant",
       "firstDetectedAt": "2026-12-11T07:19-03:00",
-      "lastDetectedAt": "2027-01-02T03:32-03:00",
+      "lastDetectedAt": "2027-01-02T11:36-03:00",
       "matchedAliases": [
         "vmos"
       ]
@@ -13483,7 +13483,7 @@
       "publishedAt": "2026-12-10T15:30:00+00:00",
       "datePrecision": "instant",
       "firstDetectedAt": "2026-12-11T07:19-03:00",
-      "lastDetectedAt": "2027-01-02T03:32-03:00",
+      "lastDetectedAt": "2027-01-02T11:36-03:00",
       "matchedAliases": [
         "southern energy"
       ]
@@ -13499,7 +13499,7 @@
       "publishedAt": "2026-12-10T09:00:00-03:00",
       "datePrecision": "instant",
       "firstDetectedAt": "2026-12-11T07:19-03:00",
-      "lastDetectedAt": "2027-01-02T03:32-03:00",
+      "lastDetectedAt": "2027-01-02T11:36-03:00",
       "matchedAliases": [
         "vmos",
         "vaca muerta oil sur"
@@ -13516,7 +13516,7 @@
       "publishedAt": "2026-12-11T11:33:00-03:00",
       "datePrecision": "instant",
       "firstDetectedAt": "2026-12-12T01:16-03:00",
-      "lastDetectedAt": "2027-01-02T03:32-03:00",
+      "lastDetectedAt": "2027-01-02T11:36-03:00",
       "matchedAliases": [
         "vmos"
       ]
@@ -13532,7 +13532,7 @@
       "publishedAt": "2026-12-13T11:25:52+00:00",
       "datePrecision": "instant",
       "firstDetectedAt": "2026-12-12T16:50-03:00",
-      "lastDetectedAt": "2027-01-02T03:32-03:00",
+      "lastDetectedAt": "2027-01-02T11:36-03:00",
       "matchedAliases": [
         "los toldos ii este"
       ]
@@ -13548,7 +13548,7 @@
       "publishedAt": "2026-12-13T11:00:51+00:00",
       "datePrecision": "instant",
       "firstDetectedAt": "2026-12-12T16:50-03:00",
-      "lastDetectedAt": "2027-01-02T03:32-03:00",
+      "lastDetectedAt": "2027-01-02T11:36-03:00",
       "matchedAliases": [
         "southern energy"
       ]
@@ -13564,7 +13564,7 @@
       "publishedAt": "2026-12-13T11:05:51+00:00",
       "datePrecision": "instant",
       "firstDetectedAt": "2026-12-13T05:39-03:00",
-      "lastDetectedAt": "2027-01-02T03:32-03:00",
+      "lastDetectedAt": "2027-01-02T11:36-03:00",
       "matchedAliases": [
         "vmos"
       ]
@@ -13580,7 +13580,7 @@
       "publishedAt": "2026-12-13T11:05:51+00:00",
       "datePrecision": "instant",
       "firstDetectedAt": "2026-12-13T05:39-03:00",
-      "lastDetectedAt": "2027-01-02T03:32-03:00",
+      "lastDetectedAt": "2027-01-02T11:36-03:00",
       "matchedAliases": [
         "rincon de aranda + pampa"
       ]
@@ -13596,7 +13596,7 @@
       "publishedAt": "2026-12-13T23:00:00+00:00",
       "datePrecision": "instant",
       "firstDetectedAt": "2026-12-13T22:01-03:00",
-      "lastDetectedAt": "2027-01-02T03:32-03:00",
+      "lastDetectedAt": "2027-01-02T11:36-03:00",
       "matchedAliases": [
         "argentina lng"
       ]
@@ -13612,7 +13612,7 @@
       "publishedAt": "2026-12-13T22:59:00+00:00",
       "datePrecision": "instant",
       "firstDetectedAt": "2026-12-13T22:01-03:00",
-      "lastDetectedAt": "2027-01-02T03:32-03:00",
+      "lastDetectedAt": "2027-01-02T11:36-03:00",
       "matchedAliases": [
         "argentina lng"
       ]
@@ -13628,7 +13628,7 @@
       "publishedAt": "2026-12-16T11:42:00-03:00",
       "datePrecision": "instant",
       "firstDetectedAt": "2026-12-16T15:00-03:00",
-      "lastDetectedAt": "2027-01-02T03:32-03:00",
+      "lastDetectedAt": "2027-01-02T11:36-03:00",
       "matchedAliases": [
         "vmos"
       ]
@@ -13644,7 +13644,7 @@
       "publishedAt": "2026-12-16T20:34:36+00:00",
       "datePrecision": "instant",
       "firstDetectedAt": "2026-12-16T21:11-03:00",
-      "lastDetectedAt": "2027-01-02T03:32-03:00",
+      "lastDetectedAt": "2027-01-02T11:36-03:00",
       "matchedAliases": [
         "san matias pipeline",
         "smp + gasoducto"
@@ -13661,7 +13661,7 @@
       "publishedAt": "2026-12-16T16:35:11-03:00",
       "datePrecision": "instant",
       "firstDetectedAt": "2026-12-16T21:11-03:00",
-      "lastDetectedAt": "2027-01-02T03:32-03:00",
+      "lastDetectedAt": "2027-01-02T11:36-03:00",
       "matchedAliases": [
         "sesa + gnl"
       ]
@@ -13677,7 +13677,7 @@
       "publishedAt": "2026-12-16T16:35:11-03:00",
       "datePrecision": "instant",
       "firstDetectedAt": "2026-12-16T21:11-03:00",
-      "lastDetectedAt": "2027-01-02T03:32-03:00",
+      "lastDetectedAt": "2027-01-02T11:36-03:00",
       "matchedAliases": [
         "san matias pipeline"
       ]
@@ -13711,7 +13711,7 @@
       "publishedAt": "2026-12-17T16:57:33+00:00",
       "datePrecision": "instant",
       "firstDetectedAt": "2026-12-17T15:30-03:00",
-      "lastDetectedAt": "2027-01-02T03:32-03:00",
+      "lastDetectedAt": "2027-01-02T11:36-03:00",
       "matchedAliases": [
         "southern energy",
         "sesa + gnl"
@@ -13728,7 +13728,7 @@
       "publishedAt": "2026-12-17T16:57:33+00:00",
       "datePrecision": "instant",
       "firstDetectedAt": "2026-12-17T15:30-03:00",
-      "lastDetectedAt": "2027-01-02T03:32-03:00",
+      "lastDetectedAt": "2027-01-02T11:36-03:00",
       "matchedAliases": [
         "san matias pipeline",
         "gasoducto + southern energy"
@@ -13745,7 +13745,7 @@
       "publishedAt": "2026-12-17T11:45:00+00:00",
       "datePrecision": "instant",
       "firstDetectedAt": "2026-12-17T15:30-03:00",
-      "lastDetectedAt": "2027-01-02T03:32-03:00",
+      "lastDetectedAt": "2027-01-02T11:36-03:00",
       "matchedAliases": [
         "southern energy"
       ]
@@ -13761,7 +13761,7 @@
       "publishedAt": "2026-12-17T11:45:00+00:00",
       "datePrecision": "instant",
       "firstDetectedAt": "2026-12-17T15:30-03:00",
-      "lastDetectedAt": "2027-01-02T03:32-03:00",
+      "lastDetectedAt": "2027-01-02T11:36-03:00",
       "matchedAliases": [
         "san matias pipeline",
         "gasoducto + southern energy"
@@ -13778,7 +13778,7 @@
       "publishedAt": "2026-12-17T19:07:35+00:00",
       "datePrecision": "instant",
       "firstDetectedAt": "2026-12-17T19:51-03:00",
-      "lastDetectedAt": "2027-01-02T03:32-03:00",
+      "lastDetectedAt": "2027-01-02T11:36-03:00",
       "matchedAliases": [
         "argentina lng"
       ]
@@ -13794,7 +13794,7 @@
       "publishedAt": "2026-12-18T09:38:00+00:00",
       "datePrecision": "instant",
       "firstDetectedAt": "2026-12-18T13:18-03:00",
-      "lastDetectedAt": "2027-01-02T03:32-03:00",
+      "lastDetectedAt": "2027-01-02T11:36-03:00",
       "matchedAliases": [
         "san matias pipeline"
       ]
@@ -13810,7 +13810,7 @@
       "publishedAt": "2026-12-21T14:51:49-03:00",
       "datePrecision": "instant",
       "firstDetectedAt": "2026-12-21T16:04-03:00",
-      "lastDetectedAt": "2027-01-02T03:32-03:00",
+      "lastDetectedAt": "2027-01-02T11:36-03:00",
       "matchedAliases": [
         "gasoducto perito moreno"
       ]
@@ -13826,7 +13826,7 @@
       "publishedAt": "2026-12-21T14:51:49-03:00",
       "datePrecision": "instant",
       "firstDetectedAt": "2026-12-21T16:04-03:00",
-      "lastDetectedAt": "2027-01-02T03:32-03:00",
+      "lastDetectedAt": "2027-01-02T11:36-03:00",
       "matchedAliases": [
         "ampliacion + perito moreno"
       ]
@@ -13842,7 +13842,7 @@
       "publishedAt": "2026-12-22T13:34:00-03:00",
       "datePrecision": "instant",
       "firstDetectedAt": "2026-12-22T13:53-03:00",
-      "lastDetectedAt": "2027-01-02T03:32-03:00",
+      "lastDetectedAt": "2027-01-02T11:36-03:00",
       "matchedAliases": [
         "southern energy",
         "hilli episeyo"
@@ -13859,7 +13859,7 @@
       "publishedAt": "2026-12-22T18:31:52+00:00",
       "datePrecision": "instant",
       "firstDetectedAt": "2026-12-22T19:04-03:00",
-      "lastDetectedAt": "2027-01-02T03:32-03:00",
+      "lastDetectedAt": "2027-01-02T11:36-03:00",
       "matchedAliases": [
         "southern energy",
         "hilli episeyo"
@@ -13876,7 +13876,7 @@
       "publishedAt": "2026-12-22T15:06:16-03:00",
       "datePrecision": "instant",
       "firstDetectedAt": "2026-12-22T19:04-03:00",
-      "lastDetectedAt": "2027-01-02T03:32-03:00",
+      "lastDetectedAt": "2027-01-02T11:36-03:00",
       "matchedAliases": [
         "vmos"
       ]
@@ -13892,7 +13892,7 @@
       "publishedAt": "2026-12-22T15:06:16-03:00",
       "datePrecision": "instant",
       "firstDetectedAt": "2026-12-22T19:04-03:00",
-      "lastDetectedAt": "2027-01-02T03:32-03:00",
+      "lastDetectedAt": "2027-01-02T11:36-03:00",
       "matchedAliases": [
         "vaca muerta centro"
       ]
@@ -13908,7 +13908,7 @@
       "publishedAt": "2026-12-22T11:30:00+00:00",
       "datePrecision": "instant",
       "firstDetectedAt": "2026-12-22T23:28-03:00",
-      "lastDetectedAt": "2027-01-02T03:32-03:00",
+      "lastDetectedAt": "2027-01-02T11:36-03:00",
       "matchedAliases": [
         "argentina lng"
       ]
@@ -13924,7 +13924,7 @@
       "publishedAt": "2026-12-25T09:23:00+00:00",
       "datePrecision": "instant",
       "firstDetectedAt": "2026-12-23T07:13-03:00",
-      "lastDetectedAt": "2027-01-02T03:32-03:00",
+      "lastDetectedAt": "2027-01-02T11:36-03:00",
       "matchedAliases": [
         "vmos"
       ]
@@ -13940,7 +13940,7 @@
       "publishedAt": "2026-12-25T09:23:00+00:00",
       "datePrecision": "instant",
       "firstDetectedAt": "2026-12-23T07:13-03:00",
-      "lastDetectedAt": "2027-01-02T03:32-03:00",
+      "lastDetectedAt": "2027-01-02T11:36-03:00",
       "matchedAliases": [
         "vaca muerta centro"
       ]
@@ -13956,7 +13956,7 @@
       "publishedAt": "2026-12-23T09:20:00+00:00",
       "datePrecision": "instant",
       "firstDetectedAt": "2026-12-23T07:13-03:00",
-      "lastDetectedAt": "2027-01-02T03:32-03:00",
+      "lastDetectedAt": "2027-01-02T11:36-03:00",
       "matchedAliases": [
         "vmos"
       ]
@@ -13972,7 +13972,7 @@
       "publishedAt": "2026-12-23T14:48:43+00:00",
       "datePrecision": "instant",
       "firstDetectedAt": "2026-12-23T14:25-03:00",
-      "lastDetectedAt": "2027-01-02T03:32-03:00",
+      "lastDetectedAt": "2027-01-02T11:36-03:00",
       "matchedAliases": [
         "argentina lng"
       ]
@@ -13988,7 +13988,7 @@
       "publishedAt": "2026-12-23T13:24:00-03:00",
       "datePrecision": "instant",
       "firstDetectedAt": "2026-12-23T14:25-03:00",
-      "lastDetectedAt": "2027-01-02T03:32-03:00",
+      "lastDetectedAt": "2027-01-02T11:36-03:00",
       "matchedAliases": [
         "gasoducto perito moreno"
       ]
@@ -14004,7 +14004,7 @@
       "publishedAt": "2026-12-23T13:24:00-03:00",
       "datePrecision": "instant",
       "firstDetectedAt": "2026-12-23T14:25-03:00",
-      "lastDetectedAt": "2027-01-02T03:32-03:00",
+      "lastDetectedAt": "2027-01-02T11:36-03:00",
       "matchedAliases": [
         "ampliacion + perito moreno"
       ]
@@ -14020,7 +14020,7 @@
       "publishedAt": "2026-12-23T11:15:00+00:00",
       "datePrecision": "instant",
       "firstDetectedAt": "2026-12-23T14:25-03:00",
-      "lastDetectedAt": "2027-01-02T03:32-03:00",
+      "lastDetectedAt": "2027-01-02T11:36-03:00",
       "matchedAliases": [
         "vmos",
         "vaca muerta oil sur"
@@ -14037,7 +14037,7 @@
       "publishedAt": "2026-12-23T11:15:00+00:00",
       "datePrecision": "instant",
       "firstDetectedAt": "2026-12-23T14:25-03:00",
-      "lastDetectedAt": "2027-01-02T03:32-03:00",
+      "lastDetectedAt": "2027-01-02T11:36-03:00",
       "matchedAliases": [
         "vmoc",
         "vaca muerta centro"
@@ -14054,7 +14054,7 @@
       "publishedAt": "2026-12-23T10:00:00-03:00",
       "datePrecision": "instant",
       "firstDetectedAt": "2026-12-23T14:25-03:00",
-      "lastDetectedAt": "2027-01-02T03:32-03:00",
+      "lastDetectedAt": "2027-01-02T11:36-03:00",
       "matchedAliases": [
         "argentina lng"
       ]
@@ -14070,7 +14070,7 @@
       "publishedAt": "2026-12-25T12:12:12-03:00",
       "datePrecision": "instant",
       "firstDetectedAt": "2026-12-25T16:55-03:00",
-      "lastDetectedAt": "2027-01-02T03:32-03:00",
+      "lastDetectedAt": "2027-01-02T11:36-03:00",
       "matchedAliases": [
         "los toldos ii este"
       ]
@@ -14086,7 +14086,7 @@
       "publishedAt": "2026-12-26T16:28:06+00:00",
       "datePrecision": "instant",
       "firstDetectedAt": "2026-12-26T15:12-03:00",
-      "lastDetectedAt": "2027-01-02T03:32-03:00",
+      "lastDetectedAt": "2027-01-02T11:36-03:00",
       "matchedAliases": [
         "vmos"
       ]
@@ -14119,7 +14119,7 @@
       "publishedAt": "2026-12-28T19:24:24+00:00",
       "datePrecision": "instant",
       "firstDetectedAt": "2026-12-28T17:05-03:00",
-      "lastDetectedAt": "2027-01-02T03:32-03:00",
+      "lastDetectedAt": "2027-01-02T11:36-03:00",
       "matchedAliases": [
         "argentina lng"
       ]
@@ -14135,7 +14135,7 @@
       "publishedAt": "2026-12-28T15:36:28-03:00",
       "datePrecision": "instant",
       "firstDetectedAt": "2026-12-28T17:05-03:00",
-      "lastDetectedAt": "2027-01-02T03:32-03:00",
+      "lastDetectedAt": "2027-01-02T11:36-03:00",
       "matchedAliases": [
         "duplicar norte"
       ]
@@ -14151,7 +14151,7 @@
       "publishedAt": "2026-12-28T09:11:00-03:00",
       "datePrecision": "instant",
       "firstDetectedAt": "2026-12-28T17:05-03:00",
-      "lastDetectedAt": "2027-01-02T03:32-03:00",
+      "lastDetectedAt": "2027-01-02T11:36-03:00",
       "matchedAliases": [
         "hilli episeyo",
         "sesa + gnl"
@@ -14168,7 +14168,7 @@
       "publishedAt": "2026-12-28T09:49:00+00:00",
       "datePrecision": "instant",
       "firstDetectedAt": "2026-12-29T00:00-03:00",
-      "lastDetectedAt": "2027-01-02T03:32-03:00",
+      "lastDetectedAt": "2027-01-02T11:36-03:00",
       "matchedAliases": [
         "vaca muerta oil sur"
       ]
@@ -14200,7 +14200,7 @@
       "publishedAt": "2026-12-29T16:19:07+00:00",
       "datePrecision": "instant",
       "firstDetectedAt": "2026-12-29T15:54-03:00",
-      "lastDetectedAt": "2027-01-02T03:32-03:00",
+      "lastDetectedAt": "2027-01-02T11:36-03:00",
       "matchedAliases": [
         "duplicar norte"
       ]
@@ -14216,7 +14216,7 @@
       "publishedAt": "2026-12-29T11:54:00-03:00",
       "datePrecision": "instant",
       "firstDetectedAt": "2026-12-29T15:54-03:00",
-      "lastDetectedAt": "2027-01-02T03:32-03:00",
+      "lastDetectedAt": "2027-01-02T11:36-03:00",
       "matchedAliases": [
         "southern energy"
       ]
@@ -14232,7 +14232,7 @@
       "publishedAt": "2026-12-29T11:54:00-03:00",
       "datePrecision": "instant",
       "firstDetectedAt": "2026-12-29T15:54-03:00",
-      "lastDetectedAt": "2027-01-02T03:32-03:00",
+      "lastDetectedAt": "2027-01-02T11:36-03:00",
       "matchedAliases": [
         "san matias pipeline",
         "smp + gasoducto",
@@ -14250,7 +14250,7 @@
       "publishedAt": "2026-12-31T09:25:00+00:00",
       "datePrecision": "instant",
       "firstDetectedAt": "2026-12-29T15:54-03:00",
-      "lastDetectedAt": "2027-01-02T03:32-03:00",
+      "lastDetectedAt": "2027-01-02T11:36-03:00",
       "matchedAliases": [
         "duplicar norte"
       ]
@@ -14282,7 +14282,7 @@
       "publishedAt": "2026-12-29T12:30:00+00:00",
       "datePrecision": "instant",
       "firstDetectedAt": "2026-12-30T04:58-03:00",
-      "lastDetectedAt": "2027-01-02T03:32-03:00",
+      "lastDetectedAt": "2027-01-02T11:36-03:00",
       "matchedAliases": [
         "duplicar norte"
       ]
@@ -14298,7 +14298,7 @@
       "publishedAt": "2026-12-30T16:07:06+00:00",
       "datePrecision": "instant",
       "firstDetectedAt": "2026-12-30T13:12-03:00",
-      "lastDetectedAt": "2027-01-02T03:32-03:00",
+      "lastDetectedAt": "2027-01-02T11:36-03:00",
       "matchedAliases": [
         "fenix + gas",
         "fenix + totalenergies"
@@ -14315,7 +14315,7 @@
       "publishedAt": "2026-12-30T13:06:11-03:00",
       "datePrecision": "instant",
       "firstDetectedAt": "2026-12-30T13:12-03:00",
-      "lastDetectedAt": "2027-01-02T03:32-03:00",
+      "lastDetectedAt": "2027-01-02T11:36-03:00",
       "matchedAliases": [
         "vmos"
       ]
@@ -14363,7 +14363,7 @@
       "publishedAt": "2026-12-30T12:15:00+00:00",
       "datePrecision": "instant",
       "firstDetectedAt": "2026-12-30T19:11-03:00",
-      "lastDetectedAt": "2027-01-02T03:32-03:00",
+      "lastDetectedAt": "2027-01-02T11:36-03:00",
       "matchedAliases": [
         "argentina lng"
       ]
@@ -14379,7 +14379,7 @@
       "publishedAt": "2026-12-30T11:00:00+00:00",
       "datePrecision": "instant",
       "firstDetectedAt": "2026-12-30T19:11-03:00",
-      "lastDetectedAt": "2027-01-02T03:32-03:00",
+      "lastDetectedAt": "2027-01-02T11:36-03:00",
       "matchedAliases": [
         "southern energy"
       ]
@@ -14395,7 +14395,7 @@
       "publishedAt": "2026-12-30T11:00:00+00:00",
       "datePrecision": "instant",
       "firstDetectedAt": "2026-12-30T19:11-03:00",
-      "lastDetectedAt": "2027-01-02T03:32-03:00",
+      "lastDetectedAt": "2027-01-02T11:36-03:00",
       "matchedAliases": [
         "gasoducto + southern energy"
       ]
@@ -14411,7 +14411,7 @@
       "publishedAt": "2026-12-30T10:45:00+00:00",
       "datePrecision": "instant",
       "firstDetectedAt": "2026-12-30T19:11-03:00",
-      "lastDetectedAt": "2027-01-02T03:32-03:00",
+      "lastDetectedAt": "2027-01-02T11:36-03:00",
       "matchedAliases": [
         "argentina lng"
       ]
@@ -14427,7 +14427,7 @@
       "publishedAt": "2026-12-31T09:31:00+00:00",
       "datePrecision": "instant",
       "firstDetectedAt": "2026-12-31T15:50-03:00",
-      "lastDetectedAt": "2027-01-02T03:32-03:00",
+      "lastDetectedAt": "2027-01-02T11:36-03:00",
       "matchedAliases": [
         "vaca muerta oil sur"
       ]
@@ -14443,7 +14443,7 @@
       "publishedAt": "2027-01-01T23:55:00-03:00",
       "datePrecision": "instant",
       "firstDetectedAt": "2027-01-02T03:32-03:00",
-      "lastDetectedAt": "2027-01-02T03:32-03:00",
+      "lastDetectedAt": "2027-01-02T11:36-03:00",
       "matchedAliases": [
         "sesa + gnl"
       ]
@@ -14459,7 +14459,7 @@
       "publishedAt": "2027-01-01T23:55:00-03:00",
       "datePrecision": "instant",
       "firstDetectedAt": "2027-01-02T03:32-03:00",
-      "lastDetectedAt": "2027-01-02T03:32-03:00",
+      "lastDetectedAt": "2027-01-02T11:36-03:00",
       "matchedAliases": [
         "vmos"
       ]
@@ -15768,6 +15768,34 @@
       "status": "pending",
       "previousHash": "bd007a089fc1ab88dac21ff333e7ad1def8f5c8edd5a956d96b923741085eb86",
       "hash": "da37cc090512ef188120c268f4ef391cbcd3392a6466941bdf802a03761d8a3d"
+    },
+    "6c101594ba92a30cd7ba45b0": {
+      "id": "6c101594ba92a30cd7ba45b0",
+      "projectId": "G14",
+      "field": "document",
+      "kind": "document",
+      "proposal": "Cambió el contenido de una fuente del proyecto",
+      "sourceUrl": "https://southern-nrg.com/el-proyecto/",
+      "sourceType": "official",
+      "sourceDate": null,
+      "detectedAt": "2027-01-02T11:36-03:00",
+      "status": "pending",
+      "previousHash": "e02a08c2cf5f61f2aa34a9a011d1e753148d1ff5807bf8806a8082c3cb7d116f",
+      "hash": "02a9dfa67d9b3142a854251ed7aa01145e2c8ef14a8c01751be1a8fc0bb94532"
+    },
+    "8ac3af831fb02ad81cfacfbf": {
+      "id": "8ac3af831fb02ad81cfacfbf",
+      "projectId": "G16",
+      "field": "document",
+      "kind": "document",
+      "proposal": "Cambió el contenido de una fuente del proyecto",
+      "sourceUrl": "https://argentina-lng.ypf.com/index-en.html",
+      "sourceType": "official",
+      "sourceDate": null,
+      "detectedAt": "2027-01-02T11:36-03:00",
+      "status": "pending",
+      "previousHash": "ea87dcaabaabe459dadabe697e711939d8d8575d0fcb1aa6178947de3a58aa78",
+      "hash": "15f45513528d9697fe6bc4938fd1f1d08e01e2363d1cf6840584be17330730a4"
     }
   },
   "sourceChecks": {
@@ -15790,8 +15818,8 @@
     "https://www.tgn.com.ar/prensa-y-novedades/novedades/": {
       "name": "TGN",
       "type": "hub",
-      "checkedAt": "2027-01-01T05:28-03:00",
-      "lastSuccessAt": "2027-01-01T05:28-03:00",
+      "checkedAt": "2027-01-02T11:36-03:00",
+      "lastSuccessAt": "2027-01-02T11:36-03:00",
       "status": "ok",
       "discovered": 2
     },
@@ -15822,11 +15850,11 @@
     "https://www.santafe.gob.ar/ms/enerfe/": {
       "name": "Santa Fe / ENERFE",
       "type": "hub",
-      "checkedAt": "2027-01-02T03:32-03:00",
+      "checkedAt": "2027-01-02T11:36-03:00",
       "lastSuccessAt": "2026-10-20T22:01-03:00",
       "status": "error",
       "discovered": 0,
-      "retryAt": "2027-01-02T09:32:56.563689-03:00",
+      "retryAt": "2027-01-02T17:36:40.701147-03:00",
       "error": "<urlopen error timed out>"
     },
     "https://www.pluspetrol.net/es/noticias": {
@@ -15872,8 +15900,8 @@
     "https://www.axionenergy.com/en-movimiento/": {
       "name": "AXION",
       "type": "hub",
-      "checkedAt": "2027-01-02T03:32-03:00",
-      "retryAt": "2027-01-02T09:32:56.563689-03:00",
+      "checkedAt": "2027-01-02T11:36-03:00",
+      "retryAt": "2027-01-02T17:36:40.701147-03:00",
       "status": "error",
       "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)>"
     },
@@ -16133,32 +16161,32 @@
     },
     "https://www.tgn.com.ar/assets/media/2026/09/2026-09-17_Comunicado_de_Prensa_TGN-Gasoducto_Manuel_Belgrano.pdf": {
       "type": "document",
-      "checkedAt": "2026-12-26T10:15-03:00",
-      "lastSuccessAt": "2026-12-26T10:15-03:00",
+      "checkedAt": "2027-01-02T11:36-03:00",
+      "lastSuccessAt": "2027-01-02T11:36-03:00",
       "status": "ok",
       "hash": "039bcc3b8113162cc8236c651fecb8a605e03952a7d792dbbaf300008a810fb5",
       "changed": false
     },
     "https://www.tgs.com.ar/tgs-avanza-con-la-decision-final-de-inversion-para-su-proyecto-de-procesamiento-de-liquidos-en-vaca-muerta/": {
       "type": "document",
-      "checkedAt": "2026-12-26T10:15-03:00",
-      "lastSuccessAt": "2026-12-26T10:15-03:00",
+      "checkedAt": "2027-01-02T11:36-03:00",
+      "lastSuccessAt": "2027-01-02T11:36-03:00",
       "status": "ok",
       "hash": "b868b0758c1e8257598f7e75fcd8445fad11a7693aa15b903738053f59a8fded",
       "changed": false
     },
     "https://www.tgs.com.ar/wp-content/uploads/2025/04/tgs_Memoria-y-Estados-Financieros-2024_ESP_OK.pdf": {
       "type": "document",
-      "checkedAt": "2026-12-26T10:15-03:00",
-      "lastSuccessAt": "2026-12-26T10:15-03:00",
+      "checkedAt": "2027-01-02T11:36-03:00",
+      "lastSuccessAt": "2027-01-02T11:36-03:00",
       "status": "ok",
       "hash": "4539c49e56ecd1d1b6a3bb3883af652e9c9594e5efebca846a5cc7e45e260c5e",
       "changed": false
     },
     "https://totalenergies.com/newsroom/argentina-production-start-fenix-offshore-gas-field/?lang=eng": {
       "type": "document",
-      "checkedAt": "2026-12-26T10:15-03:00",
-      "lastSuccessAt": "2026-12-26T10:15-03:00",
+      "checkedAt": "2027-01-02T11:36-03:00",
+      "lastSuccessAt": "2027-01-02T11:36-03:00",
       "status": "ok",
       "hash": "3226f6bc6756e5d59524dbaa6de4c6b997c7f624f17be8a7bff357dd1a67dec1",
       "changed": false
@@ -16175,8 +16203,8 @@
     },
     "https://www.pluspetrol.net/es/operaciones/argentina/la-calera": {
       "type": "document",
-      "checkedAt": "2026-12-26T10:15-03:00",
-      "lastSuccessAt": "2026-12-26T10:15-03:00",
+      "checkedAt": "2027-01-02T11:36-03:00",
+      "lastSuccessAt": "2027-01-02T11:36-03:00",
       "status": "ok",
       "hash": "899ca4a6c30e8184d44e5028690506edae23b41ac443640c643e8d6bd7940af2",
       "changed": false
@@ -16193,48 +16221,52 @@
     },
     "https://southern-nrg.com/el-proyecto/": {
       "type": "document",
-      "checkedAt": "2026-12-26T10:15-03:00",
-      "lastSuccessAt": "2026-12-26T10:15-03:00",
+      "checkedAt": "2027-01-02T11:36-03:00",
+      "lastSuccessAt": "2027-01-02T11:36-03:00",
       "status": "ok",
-      "hash": "e02a08c2cf5f61f2aa34a9a011d1e753148d1ff5807bf8806a8082c3cb7d116f",
+      "hash": "02a9dfa67d9b3142a854251ed7aa01145e2c8ef14a8c01751be1a8fc0bb94532",
       "changed": true
     },
     "https://gobierno.rionegro.gov.ar/articulo/61941/san-matias-pipeline-inicia-el-traslado-de-canos-y-las-excavaciones": {
       "type": "document",
-      "checkedAt": "2026-12-26T10:15-03:00",
+      "checkedAt": "2027-01-02T11:36-03:00",
       "lastSuccessAt": "2026-12-26T10:15-03:00",
-      "status": "ok",
+      "status": "error",
       "hash": "8c72a618c32a541a96af3008379c6d6fa1c5ca3d39d68e2c8a85f83bf5d61112",
-      "changed": false
+      "changed": false,
+      "retryAt": "2027-01-02T17:36:40.701147-03:00",
+      "error": "The read operation timed out"
     },
     "https://www.eni.com/en-IT/media/press-release/2026/08/argentina-lng-submits-application-for-rigi-approval.html": {
       "type": "document",
-      "checkedAt": "2026-12-26T10:15-03:00",
-      "lastSuccessAt": "2026-12-26T10:15-03:00",
+      "checkedAt": "2027-01-02T11:36-03:00",
+      "lastSuccessAt": "2027-01-02T11:36-03:00",
       "status": "ok",
       "hash": "18abf76ef50bfdfca9ef2640d15e68765862b142e1bc7c7d16fb03d204b6106c",
       "changed": false
     },
     "https://rionegro.gov.ar/articulo/61852/rio-negro-convoca-a-audiencia-publica-por-el-proyecto-argentina-gnl": {
       "type": "document",
-      "checkedAt": "2026-12-26T10:15-03:00",
+      "checkedAt": "2027-01-02T11:36-03:00",
       "lastSuccessAt": "2026-12-26T10:15-03:00",
-      "status": "ok",
+      "status": "error",
       "hash": "5ef90d54be60dcbe871999665a37719359551fe9dad5d96c785e7995ac59170b",
-      "changed": false
+      "changed": false,
+      "retryAt": "2027-01-02T17:36:40.701147-03:00",
+      "error": "The read operation timed out"
     },
     "https://argentina-lng.ypf.com/index-en.html": {
       "type": "document",
-      "checkedAt": "2026-12-26T10:15-03:00",
-      "lastSuccessAt": "2026-12-26T10:15-03:00",
+      "checkedAt": "2027-01-02T11:36-03:00",
+      "lastSuccessAt": "2027-01-02T11:36-03:00",
       "status": "ok",
-      "hash": "ea87dcaabaabe459dadabe697e711939d8d8575d0fcb1aa6178947de3a58aa78",
-      "changed": false
+      "hash": "15f45513528d9697fe6bc4938fd1f1d08e01e2363d1cf6840584be17330730a4",
+      "changed": true
     },
     "https://www.litoralgas.com.ar/site/informacion-util/noticias/litoralgas-avanza-en-la-puesta-en-funcionamiento-del-gasoducto-regional-centro-ii/": {
       "type": "document",
-      "checkedAt": "2026-12-26T10:15-03:00",
-      "lastSuccessAt": "2026-12-26T10:15-03:00",
+      "checkedAt": "2027-01-02T11:36-03:00",
+      "lastSuccessAt": "2027-01-02T11:36-03:00",
       "status": "ok",
       "hash": "d87b1a0cad61d5d3935797fad565b57c4b1f37d4f3e8e287a9f62e4b42d2fb4a",
       "changed": false
@@ -16291,11 +16323,11 @@
     },
     "https://legislaturacba.gob.ar/wp-content/uploads/2022/11/26-10-2022-Anexo-Ley-10485.pdf": {
       "type": "document",
-      "checkedAt": "2026-12-26T10:15-03:00",
+      "checkedAt": "2027-01-02T11:36-03:00",
       "retryAt": "2026-10-15T03:10:31.230616-03:00",
       "status": "ok",
       "error": "<urlopen error timed out>",
-      "lastSuccessAt": "2026-12-26T10:15-03:00",
+      "lastSuccessAt": "2027-01-02T11:36-03:00",
       "hash": "8bda160034da23c33f0fcc6a86da46e9266f44e78463eba2a2f108beb5924f00",
       "changed": false
     },
